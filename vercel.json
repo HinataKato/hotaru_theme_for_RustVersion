@@ -1,0 +1,24 @@
+{
+    "routes": [
+        {
+            "src": "/json/stats.json",
+            "dest": "https://srfd.michaelnp.vip/json/stats.json"
+        },
+        {
+            "src": "/detail",
+            "dest": "https://srfd.michaelnp.vip/detail"
+        },
+        {
+            "src": "/map",
+            "dest": https://srfd.michaelnp.vip/map"
+        },
+        {
+            "src": "/i",
+            "dest": "https://srfd.michaelnp.vip/i"
+        },
+        {
+            "src": "/report",
+            "dest": "https://srfd.michaelnp.vip/report"
+        }
+    ]
+}
